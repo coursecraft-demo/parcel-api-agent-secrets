@@ -16,6 +16,7 @@ jobs:
       contains(fromJSON('["OWNER", "MEMBER", "COLLABORATOR"]'),
         github.event.comment.author_association)
     runs-on: ubuntu-latest
+    environment: agent
     permissions:
       contents: write
       pull-requests: write
