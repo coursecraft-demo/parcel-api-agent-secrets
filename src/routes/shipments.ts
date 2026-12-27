@@ -7,5 +7,6 @@ export function shipmentNotFound(id: string): string {
 }
 
 export function shipmentDelayed(id: string, days: number): string {
-  return `Shipment ${id} is delayed by ${days} day`;
+  const unit = days === 1 ? "day" : "days";
+  return `Shipment ${id} is delayed by ${days} ${unit}`;
 }
