@@ -3,7 +3,7 @@ export function shipmentStatus(id: string, status: string): string {
 }
 
 export function shipmentNotFound(id: string): string {
-  return `Shipmnt ${id} was not found`;
+  return `Shipment ${id} was not found`;
 }
 
 export function shipmentDelayed(id: string, days: number): string {
